@@ -1,0 +1,15 @@
+{
+  "name": "ST7793_ESP32",
+  "version": "1.0.4",
+  "description": "High-speed 8-bit parallel driver for ST7793 (240x400) Arduino UNO TFT shields with shared resistive touchscreen on ESP32, compatible with Adafruit_GFX.",
+  "keywords": "st7793, r61509v, tft, lcd, esp32, parallel, touch, adafruit_gfx, mcufriend",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": {
+    "adafruit/Adafruit GFX Library": "^1.11.9"
+  },
+  "headers": [
+    "ST7793_ESP32.h",
+    "ST7793_Touch.h"
+  ]
+}

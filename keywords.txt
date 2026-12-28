@@ -1,0 +1,64 @@
+#######################################
+# Syntax Coloring Map For ST7793_ESP32
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+ST7793_ESP32	KEYWORD1
+ST7793_Pins	KEYWORD1
+ST7793_Touch	KEYWORD1
+ST7793_TouchPins	KEYWORD1
+ST7793_TouchCalibration	KEYWORD1
+ST7793_TouchPoint	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+begin	KEYWORD2
+reset	KEYWORD2
+readID	KEYWORD2
+readRegister	KEYWORD2
+writeRegister	KEYWORD2
+setRotation	KEYWORD2
+setAddrWindow	KEYWORD2
+pushColor	KEYWORD2
+pushColors	KEYWORD2
+fillScreen	KEYWORD2
+fillRect	KEYWORD2
+drawPixel	KEYWORD2
+readPixel	KEYWORD2
+drawFastVLine	KEYWORD2
+drawFastHLine	KEYWORD2
+drawRGBBitmap	KEYWORD2
+invertDisplay	KEYWORD2
+vertScroll	KEYWORD2
+setScrollEnabled	KEYWORD2
+displayOn	KEYWORD2
+sleep	KEYWORD2
+setPanelMirror	KEYWORD2
+color565	KEYWORD2
+getPoint	KEYWORD2
+getRawPoint	KEYWORD2
+isTouched	KEYWORD2
+setCalibration	KEYWORD2
+getCalibration	KEYWORD2
+setPressureThresholds	KEYWORD2
+restoreDisplayPins	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+ST7793_WIDTH	LITERAL1
+ST7793_HEIGHT	LITERAL1
+ST7793_BLACK	LITERAL1
+ST7793_WHITE	LITERAL1
+ST7793_RED	LITERAL1
+ST7793_GREEN	LITERAL1
+ST7793_BLUE	LITERAL1
+ST7793_CYAN	LITERAL1
+ST7793_MAGENTA	LITERAL1
+ST7793_YELLOW	LITERAL1
+ST7793_ORANGE	LITERAL1
+ST7793_DARKGREY	LITERAL1
+ST7793_LIGHTGREY	LITERAL1
